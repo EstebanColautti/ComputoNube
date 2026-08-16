@@ -1,0 +1,8 @@
+{
+    "code-runner.executorMap": {
+        "csharp": "cd $dirWithoutTrailingSlash && dotnet run"
+    },
+    "code-runner.runInTerminal": false,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.ignoreSelection": true
+}
